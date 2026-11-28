@@ -137,4 +137,4 @@ lubdub 是这个家的第二个心脏名字：[murmur](https://github.com/fishis
 
 ## License
 
-MIT
+Copyright (c) 2026 fishisfish0614。采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 协议——可分享、可改编，须署名，**禁止商用**，衍生作品须以相同协议发布。

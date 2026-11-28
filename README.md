@@ -137,4 +137,4 @@ No letters were harmed in the making of this repository — the data stays home.
 
 ## License
 
-MIT
+Copyright (c) 2026 fishisfish0614. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) — share and adapt with attribution, **no commercial use**, derivatives under the same license.
